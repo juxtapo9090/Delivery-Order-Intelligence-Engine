@@ -134,3 +134,9 @@ In *Assassin's Creed Odyssey*, Ikaros is the eagle in the sky: a scout who circl
 That is the spirit of this project. Ikaros watches the listings and marks the opportunities. The driver stays on the ground, makes the call, and owns the journey.
 
 **Be my eyes, Ikaros.**
+
+## Credits
+**Agents **
+Celeste/Rogue = Brainstroming , Analytic , Study and surgery main apk to learn their pattern , make an "adjusment program modules" for the apk criteria
+luc = building a piping line for all the architecture
+kim = the 2nd brainstroming partner for solution ,room of improvement , build the app UI ,and the narator
