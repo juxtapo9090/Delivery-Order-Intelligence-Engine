@@ -51,6 +51,20 @@ Big respect to the "company app wrapper", by the way—the decryption and the N-
 
 The goal is a fast decision loop: a listing arrives, the server evaluates it, and the driver gets a useful answer while the job still exists.
 
+## Future planning
+
+R1 is tuned for a bike. That's what I ride, so that's where the scoring started: one route, one fare, one fast decision.
+
+R1 isn't the only shape a job can take, though. The engine already computes R2 alongside R1 for a reason—bigger vehicles play a different game. Once you're in a car, a van, or a lorry, a single drop-off is rarely the whole story: the win comes from chaining.
+
+So the next steps:
+
+- **R2, tuned for car / van / lorry.** More carrying capacity, different cost curve, and a route that values a full load over a quick single job.
+- **Multi-hunting.** Several targets in the same area, or converging on the same drop zone. A bike takes one; a van can take three in one loop.
+- **Ideal task selection.** Score the combined trip, not just each listing—pick the cluster that finishes fastest, or pays best for the kilometres.
+
+R1 is the bike lane. R2 is where the vehicles come in. The eagle doesn't care what you drive—it just needs the right eyes for the right hunt.
+
 ## The hunt, from start to finish
 
 A run through Ikaros, in the order it happens.
