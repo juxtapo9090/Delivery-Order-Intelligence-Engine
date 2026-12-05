@@ -4,7 +4,7 @@
 
 ### Be my eyes.watch the listings while im sipping an ice americano and reading the road.
 
-> The eagle doesn't take the job for you. It helps you see which one is worth taking.
+> The eagle doesn't just take the job for you. It helps you see which one is worth taking.
 
 Ikaros is a delivery-order intelligence engine built around one simple idea: a driver shouldn't have to pull over, inspect a new job, calculate the route, and decide whether it is worthwhile while the offer is already ticking away.
 
