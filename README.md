@@ -55,6 +55,8 @@ The goal is a fast decision loop: a listing arrives, the server evaluates it, an
 
 R1 is tuned for a bike. That's what I ride, so that's where the scoring started: one route, one fare, one fast decision.
 
+R1 "forgiving" section ,if scanning for N-R1 taking awhile , might reduce it abit by 0.2 ,0.5 for any possible close match ideal
+
 R1 isn't the only shape a job can take, though. The engine already computes R2 alongside R1 for a reason—bigger vehicles play a different game. Once you're in a car, a van, or a lorry, a single drop-off is rarely the whole story: the win comes from chaining.
 
 So the next steps:
