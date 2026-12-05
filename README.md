@@ -137,6 +137,10 @@ That is the spirit of this project. Ikaros watches the listings and marks the op
 
 ## Credits
 **Agents **
-Celeste/Rogue = Brainstroming , Analytic , Study and surgery main apk to learn their pattern , make an "adjusment program modules" for the apk criteria
-luc = building a piping line for all the architecture
-kim = the 2nd brainstroming partner for solution ,room of improvement , build the app UI ,and the narator
+Celeste/Rogue = Brainstroming , Analytic , Study and surgery main apk to learn their pattern , make an "adjusment program modules" for the apk criteria.
+
+
+luc = building a piping line for all the architecture.
+
+
+kim = the 2nd brainstroming partner for solution ,room of improvement , build the app UI ,and the narator.
