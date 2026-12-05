@@ -40,7 +40,7 @@ and produces R1, R2, and so on for the configured criteria. On a given listing, 
 
 The phone is the eyes. The server is the brain. The driver stays in control.
 
-Big respect to the "company app wrapper", by the way—the decryption and the N-layer of security protecting their app is an absolute genius piece of work. Ikaros doesn't fight it. It reads the listings it is allowed to see, from a phone that is doing the job.
+Big respect to the "company app wrapper", by the way—the decryption and the N-layer of security protecting their app is an absolute genius piece of work. Ikaros doesn't fight it. It "reads" from above.
 
 ## The system at a glance
 
