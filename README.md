@@ -2,7 +2,7 @@
 
 ![Ikaros — Cybernetic Eagle Delivery Scout](Ikaros_%20Cybernetic%20Eagle%20Delivery%20Scout.png)
 
-### Be my eyes. I'll watch the listings while you keep moving.
+### Be my eyes.watch the listings while im sipping an ice americano and reading the road.
 
 > The eagle doesn't take the job for you. It helps you see which one is worth taking.
 
